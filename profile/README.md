@@ -63,7 +63,7 @@ Adding a model is wiring its weights into the existing operator set, not a new d
 ## Licensing
 
 - **Voice SDKs** (wake word, keyword spotting, ASR, VAD): the Kotlin, Swift, Python, Node.js, Go and C wrappers are Apache-2.0 in the open; the compiled runtime is a proprietary binary that is free to use and redistribute inside your product. Wake-word and keyword-spotting weights are ours and free to use with the SDK; the ASR weights are CC-BY-4.0, the VAD weights MIT.
-- **LinnetTTS**: the whole runtime, bindings and tools are Apache-2.0 source. The weights are under the Linnet Weights License: free in your own products, commercial included, with the built-in voices; custom voices, fine-tuning, training on the outputs and general-purpose TTS services need a separate licence.
+-  **LinnetTTS**: the code, bindings, tools and weights (including the built-in voices) are all Apache-2.0. Custom voices from VoxRT Studio come with their own terms.
 
 ## What we sell
 
